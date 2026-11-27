@@ -436,6 +436,194 @@ h2::after {
   white-space: nowrap;
 }
 
+/* Hero contact & links */
+.hero-contact {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+  color: #a0b4d6;
+  font-size: 0.95rem;
+}
+
+.hero-contact span {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.hero-links {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1.2rem;
+  border-radius: 25px;
+  background: rgba(233, 69, 96, 0.15);
+  color: #e94560;
+  border: 1px solid rgba(233, 69, 96, 0.4);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.hero-btn:hover {
+  background: rgba(233, 69, 96, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Internship company */
+.internship-company {
+  color: #e94560;
+  font-weight: 600;
+  margin-bottom: 0.8rem !important;
+  font-size: 0.95rem;
+}
+
+/* Project tech line */
+.tech-line {
+  font-size: 0.82rem;
+  color: #0f3460;
+  font-weight: 600;
+  margin-bottom: 0.8rem !important;
+  background: linear-gradient(135deg, rgba(233,69,96,0.07), rgba(15,52,96,0.07));
+  padding: 0.3rem 0.7rem;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+/* GitHub link */
+.github-link {
+  color: #e94560;
+  text-decoration: none;
+  font-size: 0.85rem;
+  margin-left: 0.5rem;
+}
+
+.github-link:hover {
+  text-decoration: underline;
+}
+
+/* Achievements */
+#achievements {
+  background: #ffffff;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.achievement-item {
+  background: #f0f4f8;
+  padding: 1.8rem;
+  border-radius: 16px;
+  text-align: center;
+  border-bottom: 3px solid #e94560;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.achievement-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(233, 69, 96, 0.12);
+}
+
+.achievement-item i {
+  font-size: 2rem;
+  color: #e94560;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.achievement-item p {
+  color: #333;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Coding Profiles */
+#coding {
+  background: #f0f4f8;
+}
+
+.coding-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.coding-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #e94560;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.coding-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(233, 69, 96, 0.15);
+}
+
+.coding-card h3 {
+  color: #1a1a2e;
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.coding-card h3 i {
+  color: #e94560;
+}
+
+.coding-card p {
+  color: #555;
+  font-size: 0.92rem;
+  margin-bottom: 0.3rem;
+}
+
+.profile-link {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.4rem 1.2rem;
+  background: linear-gradient(135deg, #e94560, #0f3460);
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: opacity 0.3s;
+}
+
+.profile-link:hover {
+  opacity: 0.85;
+}
+
+/* Cert year badge */
+.cert-year {
+  background: #f0f0f0;
+  color: #555;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 /* Contact */
 #contact {
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
