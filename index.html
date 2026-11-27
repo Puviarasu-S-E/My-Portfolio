@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Puviarasu S E - Portfolio</title>
+    <meta name="description" content="Portfolio of Puviarasu S E, Computer Science Engineering student skilled in full-stack development, data science, and competitive programming.">
+    <meta name="keywords" content="Puviarasu, portfolio, CSE, full stack, MERN, Python, React, web developer">
+    <meta name="author" content="Puviarasu S E">
+    <meta property="og:title" content="Puviarasu S E - Portfolio">
+    <meta property="og:description" content="Computer Science Engineering student | Full Stack Developer | Data Science Enthusiast">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
     <link rel="stylesheet" href="styles.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
@@ -27,7 +34,8 @@
         <section id="hero">
             <div class="hero-content">
                 <h1>PUVIARASU S E</h1>
-                <p class="subtitle">Computer Science Engineering Student</p>
+                <p class="subtitle"><span id="typed-text"></span><span class="cursor">|</span></p>
+                <a href="Puviarasu_Resume.pdf" download class="resume-btn"><i class="fas fa-download"></i> Download Resume</a>
                 <div class="hero-contact">
                     <span><i class="fas fa-phone"></i> 6379886290</span>
                     <span><i class="fas fa-envelope"></i> puviarasu.se2024cse@sece.ac.in</span>
@@ -36,14 +44,14 @@
             </div>
         </section>
 
-        <section id="about">
+        <section id="about" class="fade-section">
             <div class="container">
                 <h2>About Me</h2>
                 <p>I'm a passionate Computer Science Engineering student at Sri Eshwar College of Engineering with a strong foundation in programming, web development, and data science. I enjoy solving complex problems and building innovative solutions.</p>
             </div>
         </section>
 
-        <section id="education">
+        <section id="education" class="fade-section">
             <div class="container">
                 <h2>Education</h2>
                 <div class="education-grid">
@@ -66,7 +74,7 @@
             </div>
         </section>
 
-        <section id="internship">
+        <section id="internship" class="fade-section">
             <div class="container">
                 <h2>Internship Experience</h2>
                 <div class="internship-grid">
@@ -117,7 +125,7 @@
             </div>
         </section>
 
-        <section id="projects">
+        <section id="projects" class="fade-section">
             <div class="container">
                 <h2>Projects</h2>
                 <div class="projects-grid">
@@ -165,7 +173,7 @@
             </div>
         </section>
 
-        <section id="achievements">
+        <section id="achievements" class="fade-section">
             <div class="container">
                 <h2>Achievements</h2>
                 <div class="achievements-grid">
@@ -189,7 +197,7 @@
             </div>
         </section>
 
-        <section id="coding">
+        <section id="coding" class="fade-section">
             <div class="container">
                 <h2>Coding Profiles</h2>
                 <div class="coding-grid">
@@ -215,7 +223,7 @@
             </div>
         </section>
 
-        <section id="skills">
+        <section id="skills" class="fade-section">
             <div class="container">
                 <h2>Technical Skills</h2>
                 <div class="skills-grid">
@@ -272,7 +280,7 @@
             </div>
         </section>
 
-        <section id="certifications">
+        <section id="certifications" class="fade-section">
             <div class="container">
                 <h2>Certifications</h2>
                 <div class="cert-grid">
@@ -293,7 +301,7 @@
             </div>
         </section>
 
-        <section id="contact">
+        <section id="contact" class="fade-section">
             <div class="container">
                 <h2>Get In Touch</h2>
                 <div class="contact-content">
@@ -318,5 +326,10 @@
             <p>&copy; 2026 Puviarasu S E. All rights reserved.</p>
         </div>
     </footer>
+
+    <button id="back-to-top" title="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <button id="theme-toggle" title="Toggle theme"><i class="fas fa-moon"></i></button>
+
+    <script src="script.js"></script>
 </body>
 </html>

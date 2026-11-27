@@ -56,8 +56,14 @@ nav {
   font-size: 0.95rem;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a.active {
   color: #e94560;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #e94560;
+  padding-bottom: 2px;
 }
 
 /* Hero Section */
@@ -118,6 +124,38 @@ nav {
   color: #a0b4d6;
   font-weight: 400;
   letter-spacing: 1px;
+  min-height: 2rem;
+}
+
+.cursor {
+  animation: blink 0.7s infinite;
+  color: #e94560;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.8rem;
+  background: linear-gradient(135deg, #e94560, #c0392b);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 15px rgba(233, 69, 96, 0.4);
+}
+
+.resume-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(233, 69, 96, 0.5);
 }
 
 /* Sections */
@@ -624,7 +662,125 @@ h2::after {
   white-space: nowrap;
 }
 
-/* Contact */
+/* Fade-in on scroll */
+.fade-section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Back to top */
+#back-to-top {
+  position: fixed;
+  bottom: 5rem;
+  right: 1.5rem;
+  background: linear-gradient(135deg, #e94560, #c0392b);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(233, 69, 96, 0.4);
+  transition: transform 0.2s, opacity 0.3s;
+  z-index: 999;
+}
+
+#back-to-top:hover {
+  transform: translateY(-3px);
+}
+
+/* Theme toggle */
+#theme-toggle {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background: linear-gradient(135deg, #1a1a2e, #0f3460);
+  color: #e94560;
+  border: 1px solid rgba(233,69,96,0.4);
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+  z-index: 999;
+}
+
+#theme-toggle:hover {
+  transform: rotate(20deg);
+}
+
+/* Dark mode */
+body.dark-mode {
+  background: #0d0d1a;
+  color: #ccc;
+}
+
+body.dark-mode section:nth-child(odd) {
+  background: #0d0d1a;
+}
+
+body.dark-mode section:nth-child(even) {
+  background: #111122;
+}
+
+body.dark-mode h2 {
+  color: #e0e0e0;
+}
+
+body.dark-mode .education-item,
+body.dark-mode .internship-card,
+body.dark-mode .project-card,
+body.dark-mode .skill-category,
+body.dark-mode .cert-category,
+body.dark-mode .coding-card {
+  background: #1a1a2e;
+  color: #ccc;
+}
+
+body.dark-mode .education-item h3,
+body.dark-mode .internship-header h3,
+body.dark-mode .project-card h3,
+body.dark-mode .skill-category h3,
+body.dark-mode .cert-category h3,
+body.dark-mode .coding-card h3 {
+  color: #e0e0e0;
+}
+
+body.dark-mode .achievement-item {
+  background: #1a1a2e;
+}
+
+body.dark-mode .achievement-item p,
+body.dark-mode #about p,
+body.dark-mode .internship-card p,
+body.dark-mode .internship-card li,
+body.dark-mode .project-card p,
+body.dark-mode .project-card li,
+body.dark-mode .cert-category li,
+body.dark-mode .coding-card p {
+  color: #aaa;
+}
+
+body.dark-mode #theme-toggle {
+  background: linear-gradient(135deg, #e94560, #c0392b);
+  color: white;
+  border-color: transparent;
+}
 #contact {
   background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
   color: white;
